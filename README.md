@@ -13,13 +13,10 @@ Port of the [Insomnia VS Code theme](https://github.com/recas4/insomnia).
 |---|---|
 | **Insomnia** | Solid background, the original look |
 | **Insomnia Blur** | Blurred, translucent window (~80% opacity) |
-| **Insomnia Glass** | Blurred, more see-through window (~70% opacity) |
 
 <!-- Screenshot: Insomnia Blur -->
 
-<!-- Screenshot: Insomnia Glass -->
-
-The Blur and Glass variants use one tinted base layer with fully transparent
+The Blur variant uses one tinted base layer with fully transparent
 areas on top, so the editor, sidebar, tabs and terminal all look the same.
 They work on macOS and Windows.
 
