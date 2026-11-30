@@ -3,7 +3,8 @@
 A dark, almost monochrome theme with blue accents. Color is used sparingly:
 blue for keywords and types, purple for strings, red only when something is wrong.
 
-<!-- Screenshot: Insomnia (Solid) -->
+<img width="1361" height="896" alt="image" src="https://github.com/user-attachments/assets/772b06ac-251f-4b2b-9812-b99466f4f7c0" />
+
 
 ## Variants
 
@@ -11,8 +12,6 @@ blue for keywords and types, purple for strings, red only when something is wron
 | ----------------- | ------------------------------------------ |
 | **Insomnia**      | Solid background, the original look        |
 | **Insomnia Blur** | Blurred, translucent window (~80% opacity) |
-
-<!-- Screenshot: Insomnia Blur -->
 
 The Blur variant uses one tinted base layer with fully transparent
 areas on top, so the editor, sidebar, tabs and terminal all look the same.
