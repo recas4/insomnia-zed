@@ -3,15 +3,13 @@
 A dark, almost monochrome theme with blue accents. Color is used sparingly:
 blue for keywords and types, purple for strings, red only when something is wrong.
 
-Port of the [Insomnia VS Code theme](https://github.com/recas4/insomnia).
-
 <!-- Screenshot: Insomnia (Solid) -->
 
 ## Variants
 
-| Theme | Description |
-|---|---|
-| **Insomnia** | Solid background, the original look |
+| Theme             | Description                                |
+| ----------------- | ------------------------------------------ |
+| **Insomnia**      | Solid background, the original look        |
 | **Insomnia Blur** | Blurred, translucent window (~80% opacity) |
 
 <!-- Screenshot: Insomnia Blur -->
