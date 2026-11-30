@@ -1,10 +1,8 @@
 # Insomnia for Zed
 
-A dark, almost monochrome theme with blue accents. Color is used sparingly:
-blue for keywords and types, purple for strings, red only when something is wrong.
+A dark, almost monochrome theme with blue accents.
 
-<img width="1361" height="896" alt="image" src="https://github.com/user-attachments/assets/772b06ac-251f-4b2b-9812-b99466f4f7c0" />
-
+<img width="1372" height="869" alt="image" src="https://github.com/user-attachments/assets/b194decc-199e-4ed4-8784-b1212f4c53c8" />
 
 ## Variants
 
